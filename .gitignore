@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-ssr
+*.local
+*.local.json
+.DS_Store
+Thumbs.db
+启动个人网站预览.ps1

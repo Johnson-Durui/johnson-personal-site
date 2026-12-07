@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Johnson Durui (杜涛睿) · 1,287 ★ · Companion-Space 954 ★ · ApexCluster 331 ★ · Quantum &amp; PQC R&amp;D</title>
+  <desc id="banner-desc">Architectural dark cryo-optics banner featuring a 3D Bloch sphere statevector, Mach-Zehnder interferometry fringes, and verified high-star GitHub metrics (1,287 stars across Companion-Space 954 stars and ApexCluster 331 stars) plus pure-software Quantum &amp; PQC R&amp;D.</desc>
+  <defs>
+    <linearGradient id="bg-chamber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070d" />
+      <stop offset="58%" stop-color="#09111e" />
+      <stop offset="100%" stop-color="#0f1b2e" />
+    </linearGradient>
+    <radialGradient id="cyan-caustic" cx="78%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#38e8ff" stop-opacity="0.2" />
+      <stop offset="55%" stop-color="#38e8ff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#04070d" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="gold-core" cx="78%" cy="50%" r="22%">
+      <stop offset="0%" stop-color="#f4c97a" stop-opacity="0.24" />
+      <stop offset="65%" stop-color="#f4c97a" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#04070d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="frame-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38e8ff" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#93a8c4" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#f4c97a" stop-opacity="0.52" />
+    </linearGradient>
+    <linearGradient id="wave-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38e8ff" stop-opacity="0" />
+      <stop offset="35%" stop-color="#38e8ff" stop-opacity="0.6" />
+      <stop offset="80%" stop-color="#f4c97a" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#f4c97a" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="2" y="2" width="1196" height="336" rx="18" ry="18" />
+    </clipPath>
+    <style>
+      .font-sans {
+        font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      }
+      .mono-num {
+        font-variant-numeric: tabular-nums;
+        font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      }
+      @keyframes ringPulse {
+        0%, 100% { opacity: 0.24; transform: scale(0.985); }
+        50% { opacity: 0.58; transform: scale(1.015); }
+      }
+      @keyframes ketSweep {
+        0%, 100% { transform: rotate(-6deg); }
+        50% { transform: rotate(8deg); }
+      }
+      @keyframes phaseDash {
+        from { stroke-dashoffset: 240; }
+        to { stroke-dashoffset: 0; }
+      }
+      .ring-anim {
+        transform-origin: 955px 170px;
+        animation: ringPulse 7s ease-in-out infinite;
+      }
+      .ring-anim-delay {
+        transform-origin: 955px 170px;
+        animation: ringPulse 7s ease-in-out 3.5s infinite;
+      }
+      .ket-vector {
+        transform-origin: 955px 170px;
+        animation: ketSweep 9s ease-in-out infinite;
+      }
+      .wave-trace {
+        stroke-dasharray: 12 8;
+        animation: phaseDash 14s linear infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .ring-anim, .ring-anim-delay, .ket-vector, .wave-trace {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Deep Cryo-Optics Obsidian Base -->
+    <rect x="2" y="2" width="1196" height="336" fill="url(#bg-chamber)" />
+    <rect x="2" y="2" width="1196" height="336" fill="url(#cyan-caustic)" />
+    <rect x="2" y="2" width="1196" height="336" fill="url(#gold-core)" />
+
+    <!-- Subtle Precision Optical Grid (Right Half) -->
+    <g stroke="#93a8c4" stroke-opacity="0.07" stroke-width="1">
+      <line x1="670" y1="0" x2="670" y2="340" />
+      <line x1="765" y1="0" x2="765" y2="340" />
+      <line x1="860" y1="0" x2="860" y2="340" />
+      <line x1="955" y1="0" x2="955" y2="340" />
+      <line x1="1050" y1="0" x2="1050" y2="340" />
+      <line x1="1145" y1="0" x2="1145" y2="340" />
+      <line x1="640" y1="85" x2="1200" y2="85" />
+      <line x1="640" y1="170" x2="1200" y2="170" />
+      <line x1="640" y1="255" x2="1200" y2="255" />
+    </g>
+
+    <!-- Mach-Zehnder Interferometry Wave Traces -->
+    <path d="M 590 278 C 675 238, 745 308, 830 268 C 915 228, 985 298, 1075 256 C 1130 230, 1170 250, 1200 242" fill="none" stroke="url(#wave-cyan)" stroke-width="1.5" />
+    <path class="wave-trace" d="M 615 292 C 700 256, 765 314, 850 276 C 935 238, 1005 304, 1095 262 C 1145 236, 1178 254, 1200 248" fill="none" stroke="#38e8ff" stroke-opacity="0.35" stroke-width="1.2" />
+
+    <!-- Right Stage: 3D Bloch Sphere & Coherent Interferometry Rings (cx=955, cy=170) -->
+    <g>
+      <circle class="ring-anim" cx="955" cy="170" r="142" fill="none" stroke="#38e8ff" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 6" />
+      <circle class="ring-anim-delay" cx="955" cy="170" r="118" fill="none" stroke="#f4c97a" stroke-opacity="0.22" stroke-width="1" />
+
+      <!-- Outer Bloch Sphere Boundary -->
+      <circle cx="955" cy="170" r="94" fill="#04070d" fill-opacity="0.46" stroke="#38e8ff" stroke-opacity="0.58" stroke-width="1.5" />
+
+      <!-- Equatorial & Meridian Ellipses -->
+      <ellipse cx="955" cy="170" rx="94" ry="30" fill="none" stroke="#38e8ff" stroke-opacity="0.42" stroke-width="1.2" stroke-dasharray="5 4" />
+      <ellipse cx="955" cy="170" rx="34" ry="94" fill="none" stroke="#93a8c4" stroke-opacity="0.28" stroke-width="1.1" />
+
+      <!-- Orthogonal Z / X / Y Axes -->
+      <line x1="955" y1="62" x2="955" y2="278" stroke="#93a8c4" stroke-opacity="0.38" stroke-width="1" />
+      <line x1="846" y1="170" x2="1064" y2="170" stroke="#93a8c4" stroke-opacity="0.32" stroke-width="1" />
+      <line x1="898" y1="204" x2="1012" y2="136" stroke="#93a8c4" stroke-opacity="0.28" stroke-width="1" />
+
+      <!-- Polar Fiducials |0> and |1> -->
+      <circle cx="955" cy="76" r="3.5" fill="#38e8ff" />
+      <text x="965" y="72" class="mono-num" font-size="12" fill="#38e8ff" fill-opacity="0.92">|0&#x27E9;</text>
+      <circle cx="955" cy="264" r="3.5" fill="#93a8c4" />
+      <text x="965" y="274" class="mono-num" font-size="12" fill="#93a8c4" fill-opacity="0.85">|1&#x27E9;</text>
+
+      <!-- Cryo-Gold Precession Cone & Statevector |ψ> -->
+      <ellipse cx="955" cy="116" rx="56" ry="14" fill="none" stroke="#f4c97a" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="3 3" />
+      <g class="ket-vector">
+        <line x1="955" y1="170" x2="1004" y2="112" stroke="#f4c97a" stroke-opacity="0.28" stroke-width="6" stroke-linecap="round" />
+        <line x1="955" y1="170" x2="1004" y2="112" stroke="#f4c97a" stroke-width="2.4" stroke-linecap="round" />
+        <line x1="1004" y1="112" x2="1004" y2="182" stroke="#f4c97a" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3" />
+        <line x1="955" y1="170" x2="1004" y2="182" stroke="#38e8ff" stroke-opacity="0.45" stroke-width="1.1" />
+        <circle cx="1004" cy="112" r="5" fill="#f4c97a" />
+        <circle cx="1004" cy="112" r="9.5" fill="none" stroke="#f4c97a" stroke-opacity="0.55" stroke-width="1.2" />
+        <text x="1018" y="109" class="mono-num" font-size="13" font-weight="600" fill="#f4c97a">|&#x03C8;&#x27E9;</text>
+      </g>
+
+      <!-- Live Telemetry Readout Caption -->
+      <text x="955" y="308" text-anchor="middle" class="mono-num" font-size="11.5" fill="#93a8c4" letter-spacing="0.08em">
+        1,287 ★ · BLOCH · PQC LATTICE
+      </text>
+    </g>
+
+    <!-- Left Architectural Typography Block -->
+    <g transform="translate(52, 0)">
+      <!-- Accent Hairline Bar -->
+      <line x1="0" y1="54" x2="40" y2="54" stroke="#38e8ff" stroke-width="2" />
+      <text x="52" y="58" class="mono-num" font-size="12.5" fill="#38e8ff" letter-spacing="0.05em">
+        1,287 ★ · Companion-Space 954 ★ · ApexCluster 331 ★
+      </text>
+
+      <!-- Name & Handle -->
+      <text x="0" y="118" class="font-sans" font-size="42" font-weight="700" fill="#f2f6fc" letter-spacing="-0.02em">
+        JOHNSON DURUI · 杜涛睿
+      </text>
+
+      <!-- Concise Positioning Statement -->
+      <text x="0" y="158" class="font-sans" font-size="17" font-weight="400" fill="#d5e1f2">
+        高星开源双旗舰构建者 · 多智能体集群 · 本地优先 AI · 纯软件量子与抗量子密码研发
+      </text>
+      <text x="0" y="186" class="font-sans" font-size="14" font-weight="400" fill="#93a8c4">
+        Multi-Agent Clusters · Local-First AI Systems · Pure-Software C++20 Quantum &amp; PQC R&amp;D (In R&amp;D).
+      </text>
+
+      <!-- Clean Hairline Divider -->
+      <line x1="0" y1="218" x2="670" y2="218" stroke="#93a8c4" stroke-opacity="0.22" stroke-width="1" />
+
+      <!-- Tabular Telemetry Pillars (High-Star Flagships First) -->
+      <g transform="translate(0, 254)">
+        <text x="0" y="0" class="mono-num" font-size="20" font-weight="700" fill="#38e8ff">954 ★ · 111 Forks</text>
+        <text x="0" y="22" class="font-sans" font-size="12" fill="#93a8c4">Companion-Space · Flow HD Tutor</text>
+
+        <line x1="226" y1="-16" x2="226" y2="26" stroke="#93a8c4" stroke-opacity="0.22" stroke-width="1" />
+
+        <text x="246" y="0" class="mono-num" font-size="20" font-weight="700" fill="#f4c97a">331 ★ · 5d Surge</text>
+        <text x="246" y="22" class="font-sans" font-size="12" fill="#93a8c4">ApexCluster · 6-Lab Agent Cluster</text>
+
+        <line x1="466" y1="-16" x2="466" y2="26" stroke="#93a8c4" stroke-opacity="0.22" stroke-width="1" />
+
+        <text x="486" y="0" class="mono-num" font-size="20" font-weight="700" fill="#f2f6fc">31 C++20 Kernels</text>
+        <text x="486" y="22" class="font-sans" font-size="12" fill="#93a8c4">Quantum &amp; PQC Suite · Active R&amp;D</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Specular Bi-Chromatic Outer Frame -->
+  <rect x="2" y="2" width="1196" height="336" rx="18" ry="18" fill="none" stroke="url(#frame-stroke)" stroke-width="1.5" />
+</svg>
